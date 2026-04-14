@@ -1,0 +1,16 @@
+# WSL Distribution files
+*.zip
+*.vhdx
+*.appx
+*.msi
+*.exe
+*.tar.gz
+
+# Directories containing large distribution files
+Ubuntu2004/
+Ubuntu2004_Final/
+Ubuntu_Final/
+Ubuntu_Temp/
+
+# Git specific
+.git/
